@@ -1,0 +1,36 @@
+name: ReMynd
+name_zh: ReMynd
+vendor: ReMynd
+vendor_zh: 
+website: https://remyndai.com
+category: desktop
+description: Local photographic memory for your Mac and your AI agents.
+description_zh: Local photographic memory for your Mac and your AI agents.
+
+openclaw:
+  fork_type: unknown
+  protocol_compat: unknown
+  soul_md: null
+  mcp_support: null
+  skills_store: null
+  openclaw_lag_days: null
+
+channels:
+  wechat_clawbot: "yes"
+  qq: "unknown"
+  wecom: "unknown"
+  feishu: "unknown"
+  dingtalk: "unknown"
+  telegram: "unknown"
+  discord: "unknown"
+
+models:
+  default: null
+  supported: []
+  local_model: null
+
+deployment: other
+tags: [macOS, AI, productivity, local memory, MCP, desktop]
+notes: ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Works with Claude Code, Codex, or any MCP agent on the free plan; cloud AI uses zero-retention endpoints.
+verified: false
+last_updated: "2026-12-20"
