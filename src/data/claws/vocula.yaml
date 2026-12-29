@@ -1,0 +1,35 @@
+name: Vocula
+name_zh: Vocula
+vendor: Linnk, Inc.
+vendor_zh: Linnk, Inc.
+website: https://vocula.ai/
+category: other
+description: Vocula turns a brief or a video into a finished recording with voices, sound effects and music together. Video creators can add narration fitted to each shot, review the script and timing, and change individual lines. It returns the voiced video, audio, captions and script. Use only videos and voices you have permission to use.
+description_zh: Vocula 可将一句需求或视频制作为包含配音、音效和音乐的完整录音。视频创作者可为画面配旁白、检查脚本与时间，并单独修改某句话。成品可包含配音视频、音频、字幕和脚本。仅使用获授权的视频与声音。
+
+openclaw:
+  fork_type: unknown
+  protocol_compat: unknown
+  soul_md: null
+  mcp_support: null
+  skills_store: null
+  openclaw_lag_days: null
+
+channels:
+  wechat_clawbot: "no"
+  qq: "unknown"
+  wecom: "unknown"
+  feishu: "unknown"
+  dingtalk: "unknown"
+  telegram: "unknown"
+  discord: "unknown"
+
+models:
+  default: null
+  supported: []
+  local_model: null
+
+deployment: cloud
+tags: []
+verified: false
+last_updated: "2026-12-29"
