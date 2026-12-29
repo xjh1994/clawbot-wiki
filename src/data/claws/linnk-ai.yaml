@@ -1,0 +1,34 @@
+name: Linnk AI
+name_zh: 
+vendor: Linnk AI
+vendor_zh: 
+category: cloud
+description: Linnk AI translates PDFs, Word documents, presentations, and scanned files while aiming to preserve the original layout. Review specialized terminology, numbers, and complex formatting against the source.
+description_zh: Linnk AI 可翻译 PDF、Word 文档、演示文稿和扫描文件，并尽量保留原有版式。专业术语、数字和复杂格式仍应对照原文核查。
+
+openclaw:
+  fork_type: unknown
+  protocol_compat: unknown
+  soul_md: null
+  mcp_support: null
+  skills_store: null
+  openclaw_lag_days: null
+
+channels:
+  wechat_clawbot: "unknown"
+  qq: "unknown"
+  wecom: "unknown"
+  feishu: "unknown"
+  dingtalk: "unknown"
+  telegram: "unknown"
+  discord: "unknown"
+
+models:
+  default: null
+  supported: []
+  local_model: null
+
+deployment: cloud
+tags: []
+verified: false
+last_updated: "2026-12-29"
