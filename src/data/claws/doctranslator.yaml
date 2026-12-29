@@ -1,0 +1,35 @@
+name: DocTranslator
+name_zh: 
+vendor: DocTranslator
+vendor_zh: 
+website: https://doctranslator.net/
+category: other
+description: AI document translation for PDF, Word, PowerPoint, Excel and other formats. It supports over 100 languages and is designed to preserve document layout.
+description_zh: AI 文档翻译服务，支持 PDF、Word、PowerPoint、Excel 等格式和 100 多种语言，并设计用于保留文档版式。
+
+openclaw:
+  fork_type: unknown
+  protocol_compat: unknown
+  soul_md: null
+  mcp_support: null
+  skills_store: null
+  openclaw_lag_days: null
+
+channels:
+  wechat_clawbot: "unknown"
+  qq: "unknown"
+  wecom: "unknown"
+  feishu: "unknown"
+  dingtalk: "unknown"
+  telegram: "unknown"
+  discord: "unknown"
+
+models:
+  default: null
+  supported: []
+  local_model: null
+
+deployment: cloud
+tags: []
+verified: false
+last_updated: "2026-12-29"
